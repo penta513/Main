@@ -100,6 +100,34 @@ body {
     text-align: center;
   }
 
+  .menu-button {
+  display: none;
+  background: #3978b9;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+@media (max-width: 850px) {
+  .menu-button {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+  }
+
+  .nav-links.menu-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
   .logo {
     font-size: 18px;
   }
